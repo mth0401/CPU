@@ -17,7 +17,7 @@ The CPU runs machine-code programs produced by the companion assembler in `../As
 ## Building
 
 ```
-gcc -std=c17 -Wall *.c -o cpu
+gcc -g *.c -o cpu
 ```
 
 ## Running
@@ -34,6 +34,11 @@ Copy `.out` file to the CPU:
 
 ```
 cp testFactorial.out ../CPU
+```
+Run the file:
+
+```
+./cpu testFactorial.out
 ```
 
 ```
